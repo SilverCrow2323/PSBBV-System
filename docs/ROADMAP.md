@@ -32,3 +32,8 @@ Remain at the current 0.1.0 / planned baseline until the portable model, Vita ad
 
 - Verified [System node validation #46124474146](https://github.com/SilverCrow2323/PSBBV-System/actions/runs/46124474146); the portable preferences codec host tests passed in [run #45849647062](https://github.com/SilverCrow2323/PSBBV-System/actions/runs/45849647062).
 - Remaining gate: validate preference persistence, device-specific settings and rollback through the Core on physical Vita hardware.
+
+## Release readiness verification — 2026-11-28
+
+- Workflow evidence: https://github.com/SilverCrow2323/PSBBV-System/actions/runs/46179989779.
+- The node-identity contract passed on `1f52340`. System settings persistence and privileged operations remain unqualified on Vita; the component stays separate from Core.
