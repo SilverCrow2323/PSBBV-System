@@ -27,3 +27,8 @@ Manifest identity/schema pass; domain capabilities and permissions are least-pri
 
 ## Release target
 Remain at the current 0.1.0 / planned baseline until the portable model, Vita adapter and device recovery gates are complete.
+
+## Evening integration evidence — 2026-11-28
+
+- Verified [System node validation #46124474146](https://github.com/SilverCrow2323/PSBBV-System/actions/runs/46124474146); the portable preferences codec host tests passed in [run #45849647062](https://github.com/SilverCrow2323/PSBBV-System/actions/runs/45849647062).
+- Remaining gate: validate preference persistence, device-specific settings and rollback through the Core on physical Vita hardware.
