@@ -37,3 +37,9 @@ Remain at the current 0.1.0 / planned baseline until the portable model, Vita ad
 
 - Workflow evidence: https://github.com/SilverCrow2323/PSBBV-System/actions/runs/46179989779.
 - The node-identity contract passed on `1f52340`. System settings persistence and privileged operations remain unqualified on Vita; the component stays separate from Core.
+
+
+## Core contract v1 synchronization — 2026-11-29
+
+- Linked the System node to PSBBV Core's versioned manifest/lifecycle contract.
+- Added identity regression coverage for manifest schema version, Core API version and node semantic version. The pinned schema remains byte-identical to the Core contract copy; device mutation safeguards and physical Vita validation remain separate gates.
